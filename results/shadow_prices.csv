@@ -1,0 +1,8 @@
+warehouse,capacity,shadow_space,shadow_cold,expansion_value_per_unit,rent_per_unit,net_gain_per_unit,expand
+Sharjah Industrial,6000.0,5.21,0.881,5.475,4.025,1.45,YES
+Ras Al Khor Dubai,4800.0,3.256,0.636,3.447,6.325,-2.878,no
+JAFZA Jebel Ali,8400.0,2.491,0.158,2.538,5.175,-2.637,no
+Dubai South,9600.0,1.662,-0.0,1.662,4.6,-2.938,no
+Mussafah Abu Dhabi,4800.0,0.047,-0.0,0.047,4.37,-4.323,no
+KIZAD Abu Dhabi,9000.0,-0.0,-0.0,-0.0,3.795,-3.795,no
+Al Ain Industrial,4200.0,-0.0,-0.0,-0.0,3.22,-3.22,no

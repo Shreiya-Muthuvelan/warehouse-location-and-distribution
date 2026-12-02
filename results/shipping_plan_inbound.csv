@@ -1,0 +1,22 @@
+supplier,warehouse,product,units
+Jebel Ali Port,JAFZA Jebel Ali,Ambient,4171.0
+Jebel Ali Port,JAFZA Jebel Ali,Chilled,1728.0
+Jebel Ali Port,JAFZA Jebel Ali,Bulky,545.0
+Jebel Ali Port,Dubai South,Ambient,4493.0
+Jebel Ali Port,Dubai South,Chilled,2000.0
+Jebel Ali Port,Dubai South,Bulky,640.0
+Jebel Ali Port,Al Ain Industrial,Ambient,1885.0
+Jebel Ali Port,Al Ain Industrial,Chilled,771.0
+Jebel Ali Port,Al Ain Industrial,Bulky,284.0
+Khalifa Port,KIZAD Abu Dhabi,Ambient,3181.0
+Khalifa Port,KIZAD Abu Dhabi,Chilled,1225.0
+Khalifa Port,KIZAD Abu Dhabi,Bulky,387.0
+Khalifa Port,Mussafah Abu Dhabi,Ambient,2268.0
+Khalifa Port,Mussafah Abu Dhabi,Chilled,1015.0
+Khalifa Port,Mussafah Abu Dhabi,Bulky,298.0
+Sharjah Local Factory,Ras Al Khor Dubai,Ambient,2372.0
+Sharjah Local Factory,Ras Al Khor Dubai,Chilled,1000.0
+Sharjah Local Factory,Ras Al Khor Dubai,Bulky,307.0
+Sharjah Local Factory,Sharjah Industrial,Ambient,2941.0
+Sharjah Local Factory,Sharjah Industrial,Chilled,1266.0
+Sharjah Local Factory,Sharjah Industrial,Bulky,384.0

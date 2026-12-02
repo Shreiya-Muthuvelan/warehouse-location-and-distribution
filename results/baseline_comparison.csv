@@ -1,0 +1,5 @@
+,open sites,fixed,inbound,outbound,handling,total,excess vs optimal (%),optimum saves (%)
+A: Open all + nearest,12.0,290655.0,40991.8,95676.4,67947.9,495271.2,18.9,15.9
+"B: Nearest, close unused",8.0,239775.0,40991.8,95676.4,67947.9,444391.2,6.7,6.3
+C: Greedy drop heuristic,7.0,210795.0,38902.4,101414.5,65372.4,416484.3,0.0,0.0
+OPTIMAL (MILP),7.0,210795.0,38902.4,101414.5,65372.4,416484.3,0.0,0.0

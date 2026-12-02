@@ -1,0 +1,13 @@
+warehouse,lat,lon,capacity,rent,handling,cold,cold_capacity,fixed_cost
+JAFZA Jebel Ali,25.005,55.09,8400.0,4.5,1.8,True,2520.0,43470.0
+Dubai South,24.9,55.16,9600.0,4.0,1.7,True,2880.0,44160.0
+Dubai Investment Pk,24.97,55.17,5400.0,4.2,1.9,False,0.0,22680.0
+Al Quoz Dubai,25.14,55.23,4200.0,6.0,2.6,True,1260.0,28980.0
+Ras Al Khor Dubai,25.18,55.34,4800.0,5.5,2.5,True,1440.0,30360.0
+Sharjah Industrial,25.3,55.41,6000.0,3.5,2.0,True,1800.0,24150.0
+Ajman Industrial,25.4,55.47,3600.0,3.0,2.0,False,0.0,10800.0
+KIZAD Abu Dhabi,24.8,54.68,9000.0,3.3,1.8,True,2700.0,34155.0
+Mussafah Abu Dhabi,24.35,54.49,4800.0,3.8,2.2,True,1440.0,20976.0
+Al Ain Industrial,24.22,55.75,4200.0,2.8,2.3,True,1260.0,13524.0
+RAK RAKEZ,25.7,55.8,3600.0,2.5,2.4,False,0.0,9000.0
+Fujairah Free Zone,25.12,56.34,3000.0,2.8,2.4,False,0.0,8400.0

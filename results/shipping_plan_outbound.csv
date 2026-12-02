@@ -1,0 +1,121 @@
+warehouse,store,product,units,km
+Dubai South,Dubai-01,Ambient,578.0,39.1
+Dubai South,Dubai-01,Chilled,253.0,39.1
+Dubai South,Dubai-01,Bulky,88.0,39.1
+JAFZA Jebel Ali,Dubai-02,Ambient,643.0,14.4
+JAFZA Jebel Ali,Dubai-02,Chilled,237.0,14.4
+JAFZA Jebel Ali,Dubai-02,Bulky,79.0,14.4
+Dubai South,Dubai-03,Ambient,569.0,42.6
+Dubai South,Dubai-03,Chilled,280.0,42.6
+Dubai South,Dubai-03,Bulky,75.0,42.6
+Dubai South,Dubai-04,Ambient,659.0,56.5
+Dubai South,Dubai-04,Chilled,264.0,56.5
+Dubai South,Dubai-04,Bulky,81.0,56.5
+Dubai South,Dubai-05,Ambient,626.0,57.9
+Dubai South,Dubai-05,Chilled,302.0,57.9
+Dubai South,Dubai-05,Bulky,78.0,57.9
+JAFZA Jebel Ali,Dubai-06,Ambient,354.0,35.2
+JAFZA Jebel Ali,Dubai-06,Chilled,180.0,35.2
+JAFZA Jebel Ali,Dubai-06,Bulky,56.0,35.2
+JAFZA Jebel Ali,Dubai-07,Ambient,930.0,35.3
+JAFZA Jebel Ali,Dubai-07,Chilled,416.0,35.3
+JAFZA Jebel Ali,Dubai-07,Bulky,125.0,35.3
+JAFZA Jebel Ali,Dubai-08,Ambient,406.0,46.2
+JAFZA Jebel Ali,Dubai-08,Chilled,187.0,46.2
+JAFZA Jebel Ali,Dubai-08,Bulky,53.0,46.2
+Dubai South,Dubai-09,Ambient,595.0,44.2
+Dubai South,Dubai-09,Chilled,258.0,44.2
+Dubai South,Dubai-09,Bulky,93.0,44.2
+JAFZA Jebel Ali,Dubai-10,Ambient,447.0,42.5
+JAFZA Jebel Ali,Dubai-10,Chilled,166.0,42.5
+JAFZA Jebel Ali,Dubai-10,Bulky,54.0,42.5
+JAFZA Jebel Ali,Dubai-11,Ambient,676.0,30.6
+JAFZA Jebel Ali,Dubai-11,Chilled,255.0,30.6
+JAFZA Jebel Ali,Dubai-11,Bulky,80.0,30.6
+Ras Al Khor Dubai,Dubai-12,Ambient,378.0,9.2
+Ras Al Khor Dubai,Dubai-12,Chilled,187.0,9.2
+Ras Al Khor Dubai,Dubai-12,Bulky,58.0,9.2
+JAFZA Jebel Ali,Dubai-13,Ambient,407.0,25.4
+JAFZA Jebel Ali,Dubai-13,Chilled,148.0,25.4
+JAFZA Jebel Ali,Dubai-13,Bulky,56.0,25.4
+Dubai South,Dubai-14,Ambient,566.0,54.5
+Dubai South,Dubai-14,Chilled,237.0,54.5
+Dubai South,Dubai-14,Bulky,94.0,54.5
+KIZAD Abu Dhabi,Abu Dhabi-01,Ambient,1147.0,62.0
+KIZAD Abu Dhabi,Abu Dhabi-01,Chilled,412.0,62.0
+KIZAD Abu Dhabi,Abu Dhabi-01,Bulky,120.0,62.0
+KIZAD Abu Dhabi,Abu Dhabi-02,Ambient,376.0,57.2
+KIZAD Abu Dhabi,Abu Dhabi-02,Chilled,181.0,57.2
+KIZAD Abu Dhabi,Abu Dhabi-02,Bulky,45.0,57.2
+KIZAD Abu Dhabi,Abu Dhabi-03,Ambient,410.0,62.3
+KIZAD Abu Dhabi,Abu Dhabi-03,Chilled,176.0,62.3
+KIZAD Abu Dhabi,Abu Dhabi-03,Bulky,57.0,62.3
+Mussafah Abu Dhabi,Abu Dhabi-04,Ambient,551.0,17.1
+Mussafah Abu Dhabi,Abu Dhabi-04,Chilled,282.0,17.1
+Mussafah Abu Dhabi,Abu Dhabi-04,Bulky,81.0,17.1
+Mussafah Abu Dhabi,Abu Dhabi-05,Ambient,627.0,18.9
+Mussafah Abu Dhabi,Abu Dhabi-05,Chilled,293.0,18.9
+Mussafah Abu Dhabi,Abu Dhabi-05,Bulky,79.0,18.9
+Mussafah Abu Dhabi,Abu Dhabi-06,Ambient,377.0,9.7
+Mussafah Abu Dhabi,Abu Dhabi-06,Chilled,176.0,9.7
+Mussafah Abu Dhabi,Abu Dhabi-06,Bulky,50.0,9.7
+Mussafah Abu Dhabi,Abu Dhabi-07,Ambient,713.0,17.5
+Mussafah Abu Dhabi,Abu Dhabi-07,Chilled,264.0,17.5
+Mussafah Abu Dhabi,Abu Dhabi-07,Bulky,88.0,17.5
+KIZAD Abu Dhabi,Abu Dhabi-08,Ambient,644.0,55.4
+KIZAD Abu Dhabi,Abu Dhabi-08,Chilled,248.0,55.4
+KIZAD Abu Dhabi,Abu Dhabi-08,Bulky,95.0,55.4
+Sharjah Industrial,Sharjah-01,Ambient,357.0,5.6
+Sharjah Industrial,Sharjah-01,Chilled,162.0,5.6
+Sharjah Industrial,Sharjah-01,Bulky,45.0,5.6
+Dubai South,Sharjah-02,Ambient,558.0,63.1
+Dubai South,Sharjah-02,Chilled,262.0,63.1
+Dubai South,Sharjah-02,Bulky,90.0,63.1
+Dubai South,Sharjah-03,Ambient,342.0,75.1
+Dubai South,Sharjah-03,Chilled,144.0,75.1
+Dubai South,Sharjah-03,Bulky,41.0,75.1
+Sharjah Industrial,Sharjah-04,Ambient,604.0,4.8
+Sharjah Industrial,Sharjah-04,Chilled,220.0,4.8
+Sharjah Industrial,Sharjah-04,Bulky,81.0,4.8
+Sharjah Industrial,Sharjah-05,Ambient,589.0,5.5
+Sharjah Industrial,Sharjah-05,Chilled,269.0,5.5
+Sharjah Industrial,Sharjah-05,Bulky,83.0,5.5
+JAFZA Jebel Ali,Sharjah-06,Ambient,308.0,61.4
+JAFZA Jebel Ali,Sharjah-06,Chilled,139.0,61.4
+JAFZA Jebel Ali,Sharjah-06,Bulky,42.0,61.4
+Sharjah Industrial,Ajman-01,Ambient,593.0,17.5
+Sharjah Industrial,Ajman-01,Chilled,254.0,17.5
+Sharjah Industrial,Ajman-01,Bulky,64.0,17.5
+KIZAD Abu Dhabi,Ajman-02,Ambient,604.0,134.7
+KIZAD Abu Dhabi,Ajman-02,Chilled,208.0,134.7
+KIZAD Abu Dhabi,Ajman-02,Bulky,70.0,134.7
+Al Ain Industrial,Al Ain-01,Ambient,482.0,2.2
+Al Ain Industrial,Al Ain-01,Chilled,200.0,2.2
+Al Ain Industrial,Al Ain-01,Bulky,82.0,2.2
+Al Ain Industrial,Al Ain-02,Ambient,549.0,12.9
+Al Ain Industrial,Al Ain-02,Chilled,247.0,12.9
+Al Ain Industrial,Al Ain-02,Bulky,74.0,12.9
+Al Ain Industrial,Al Ain-03,Ambient,286.0,8.0
+Al Ain Industrial,Al Ain-03,Chilled,121.0,8.0
+Al Ain Industrial,Al Ain-03,Bulky,49.0,8.0
+Al Ain Industrial,Al Ain-04,Ambient,568.0,8.9
+Al Ain Industrial,Al Ain-04,Chilled,203.0,8.9
+Al Ain Industrial,Al Ain-04,Bulky,79.0,8.9
+Sharjah Industrial,RAK-01,Ambient,477.0,99.7
+Sharjah Industrial,RAK-01,Chilled,219.0,99.7
+Sharjah Industrial,RAK-01,Bulky,67.0,99.7
+Sharjah Industrial,RAK-02,Ambient,321.0,94.8
+Sharjah Industrial,RAK-02,Chilled,142.0,94.8
+Sharjah Industrial,RAK-02,Bulky,44.0,94.8
+Ras Al Khor Dubai,RAK-03,Ambient,545.0,113.2
+Ras Al Khor Dubai,RAK-03,Chilled,193.0,113.2
+Ras Al Khor Dubai,RAK-03,Bulky,58.0,113.2
+Ras Al Khor Dubai,Fujairah-01,Ambient,519.0,124.4
+Ras Al Khor Dubai,Fujairah-01,Chilled,189.0,124.4
+Ras Al Khor Dubai,Fujairah-01,Bulky,56.0,124.4
+Ras Al Khor Dubai,Fujairah-02,Ambient,424.0,130.9
+Ras Al Khor Dubai,Fujairah-02,Chilled,217.0,130.9
+Ras Al Khor Dubai,Fujairah-02,Bulky,70.0,130.9
+Ras Al Khor Dubai,UAQ-01,Ambient,506.0,63.3
+Ras Al Khor Dubai,UAQ-01,Chilled,214.0,63.3
+Ras Al Khor Dubai,UAQ-01,Bulky,65.0,63.3

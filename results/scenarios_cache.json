@@ -1,0 +1,194 @@
+{
+ "Base case": {
+  "scenario": "Base case",
+  "status": "Optimal",
+  "total": 416484.2567999997,
+  "open": [
+   "JAFZA Jebel Ali",
+   "Dubai South",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Al Ain Industrial"
+  ],
+  "costs": {
+   "fixed": 210795.0,
+   "inbound": 38902.3848,
+   "outbound": 101414.47199999995,
+   "handling": 65372.39999999999
+  },
+  "seconds": 280.91,
+  "unchanged_total": 416484.2567999997,
+  "unchanged_feasible": true,
+  "group": "base"
+ },
+ "Demand +10%": {
+  "scenario": "Demand +10%",
+  "status": "Optimal",
+  "total": 468016.0134000001,
+  "open": [
+   "JAFZA Jebel Ali",
+   "Dubai South",
+   "Al Quoz Dubai",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Al Ain Industrial"
+  ],
+  "costs": {
+   "fixed": 239775.0,
+   "inbound": 39403.916399999995,
+   "outbound": 115447.89699999997,
+   "handling": 73389.20000000004
+  },
+  "seconds": 2.1,
+  "unchanged_total": NaN,
+  "unchanged_feasible": false,
+  "heur_total": 468979.7476,
+  "heur_open": [
+   "Al Ain Industrial",
+   "Al Quoz Dubai",
+   "Dubai South",
+   "JAFZA Jebel Ali",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial"
+  ],
+  "heur_seconds": 24.2,
+  "group": "demand"
+ },
+ "Transport cost +30%": {
+  "scenario": "Transport cost +30%",
+  "status": "Optimal",
+  "total": 458628.70774,
+  "open": [
+   "JAFZA Jebel Ali",
+   "Dubai South",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Al Ain Industrial"
+  ],
+  "costs": {
+   "fixed": 210795.0,
+   "inbound": 50591.44584,
+   "outbound": 131872.86190000008,
+   "handling": 65369.399999999994
+  },
+  "seconds": 26.1,
+  "unchanged_total": 461761.0392999999,
+  "unchanged_feasible": true,
+  "heur_total": 461761.0392999999,
+  "heur_open": [
+   "Al Ain Industrial",
+   "Dubai South",
+   "JAFZA Jebel Ali",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial"
+  ],
+  "heur_seconds": 25.4,
+  "group": "transport"
+ },
+ "Fixed cost x1.5": {
+  "scenario": "Fixed cost x1.5",
+  "status": "Optimal",
+  "total": 523776.91080000007,
+  "open": [
+   "JAFZA Jebel Ali",
+   "Dubai South",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Al Ain Industrial"
+  ],
+  "costs": {
+   "fixed": 316192.5,
+   "inbound": 38910.0018,
+   "outbound": 103324.70900000002,
+   "handling": 65349.69999999999
+  },
+  "seconds": 1.4,
+  "unchanged_total": 526869.222,
+  "unchanged_feasible": true,
+  "group": "fixed"
+ },
+ "Partial outage: JAFZA -50% capacity": {
+  "scenario": "Partial outage: JAFZA -50% capacity",
+  "status": "Optimal",
+  "total": 446913.3544000001,
+  "open": [
+   "JAFZA Jebel Ali",
+   "Dubai South",
+   "Al Quoz Dubai",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Al Ain Industrial"
+  ],
+  "costs": {
+   "fixed": 239775.0,
+   "inbound": 42180.068400000004,
+   "outbound": 97057.98600000002,
+   "handling": 67900.29999999999
+  },
+  "seconds": 2.0,
+  "unchanged_total": NaN,
+  "unchanged_feasible": false,
+  "heur_total": 446702.20099999965,
+  "heur_open": [
+   "Al Ain Industrial",
+   "Al Quoz Dubai",
+   "Dubai South",
+   "JAFZA Jebel Ali",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial"
+  ],
+  "heur_seconds": 23.5,
+  "group": "partial"
+ },
+ "Service limit 130 km": {
+  "scenario": "Service limit 130 km",
+  "status": "Optimal",
+  "total": 417281.3359999996,
+  "open": [
+   "JAFZA Jebel Ali",
+   "Dubai South",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Al Ain Industrial"
+  ],
+  "costs": {
+   "fixed": 210795.0,
+   "inbound": 38868.98700000001,
+   "outbound": 102238.94899999998,
+   "handling": 65378.39999999999
+  },
+  "seconds": 24.4,
+  "unchanged_total": 421214.56280000025,
+  "unchanged_feasible": true,
+  "heur_total": 421214.56280000025,
+  "heur_open": [
+   "Al Ain Industrial",
+   "Dubai South",
+   "JAFZA Jebel Ali",
+   "KIZAD Abu Dhabi",
+   "Mussafah Abu Dhabi",
+   "Ras Al Khor Dubai",
+   "Sharjah Industrial"
+  ],
+  "heur_seconds": 20.6,
+  "group": "service"
+ }
+}

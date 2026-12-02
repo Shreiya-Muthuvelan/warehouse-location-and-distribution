@@ -1,0 +1,7 @@
+scenario,group,status,total,change_pct,n_open,opened,closed,fixed,inbound,outbound,handling,unchanged_total,unchanged_feasible,heuristic_total,solve_s,value_of_adapting_pct,heuristic_excess_pct
+Base case,base,Optimal,416484.26,0.0,7,,,210795.0,38902.38,101414.47,65372.4,416484.26,True,,280.91,0.0,
+Demand +10%,demand,Optimal,468016.01,12.37,8,Al Quoz Dubai,,239775.0,39403.92,115447.9,73389.2,,False,468979.75,2.1,,0.21
+Transport cost +30%,transport,Optimal,458628.71,10.12,7,,,210795.0,50591.45,131872.86,65369.4,461761.04,True,461761.04,26.1,0.68,0.68
+Fixed cost x1.5,fixed,Optimal,523776.91,25.76,7,,,316192.5,38910.0,103324.71,65349.7,526869.22,True,,1.4,0.59,
+Partial outage: JAFZA -50% capacity,partial,Optimal,446913.35,7.31,8,Al Quoz Dubai,,239775.0,42180.07,97057.99,67900.3,,False,446702.2,2.0,,-0.05
+Service limit 130 km,service,Optimal,417281.34,0.19,7,,,210795.0,38868.99,102238.95,65378.4,421214.56,True,421214.56,24.4,0.94,0.94

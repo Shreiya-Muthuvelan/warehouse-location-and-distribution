@@ -1,0 +1,4 @@
+product,volume,cost_per_unit_km,base_demand
+Ambient,1.0,0.05,600
+Chilled,1.5,0.09,250
+Bulky,3.0,0.12,80
